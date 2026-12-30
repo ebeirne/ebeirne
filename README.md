@@ -1,6 +1,6 @@
 ## I find out how robot software fails
 
-[![Paths of 16 simulated drones after losing GPS. Twelve end up more than 15 meters away.](https://ebeirne.github.io/og.png)](https://ebeirne.github.io)
+[![Paths of 16 simulated drones after losing GPS. Twelve end up more than 15 meters away.](https://ethan-beirne.vercel.app/og.png)](https://ethan-beirne.vercel.app)
 
 | | What I tested | What happened |
 |---|---|---|
@@ -12,4 +12,4 @@ Outside my own projects: [a small fix merged into rdq](https://github.com/s1g6r/
 
 Claude Code, an AI coding agent, writes the code. I choose what to test and approve each step.
 
-I'm open to sales, support and testing jobs, in New York or remote: [ebeirne.github.io](https://ebeirne.github.io) or [LinkedIn](https://www.linkedin.com/in/ethanbeirne).
+I'm open to sales, support and testing jobs, in New York or remote: [ethan-beirne.vercel.app](https://ethan-beirne.vercel.app) or [LinkedIn](https://www.linkedin.com/in/ethanbeirne).
