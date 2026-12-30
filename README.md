@@ -4,7 +4,7 @@
 
 | | What I tested | What happened |
 |---|---|---|
-| [px4-fault-tests](https://github.com/ebeirne/px4-fault-tests) | Broke one sensor at a time on a simulated drone, over 300 flights | 5 of 8 requirements passed. Losing GPS caused nearly every drone failure |
+| [px4-fault-tests](https://github.com/ebeirne/px4-fault-tests) | Broke one part at a time on a simulated drone: 240 flights with a fault, 60 without | 5 of 8 requirements passed. Losing GPS caused nearly every drone failure |
 | [drone-nav-filter](https://github.com/ebeirne/drone-nav-filter) | Ran a C++ navigation filter 27,000 times, mostly on bad position data | Wrong without warning in 4% of runs, against 46% for a basic filter. It still misses slow drift |
 | [handoff](https://github.com/ebeirne/handoff) | Checked 6,640 public robot recordings before anyone trains on them | About 1% flagged, not counting two datasets that repeat commands by design |
 
